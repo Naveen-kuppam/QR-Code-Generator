@@ -1,0 +1,25 @@
+.QRCODE{
+	background-color: #739597;
+	color: black;
+	border:2px solid #739597;
+	border-radius: 10px;
+	margin:0px 20px;
+	text-align: center;
+}
+
+.Qr{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 70vh;
+}
+.main{
+	background-color:skyblue;
+	padding: 20px;
+	border-radius:10px;
+}
+button{
+	margin-top:20px;
+	text-align: center;
+	align-items: center;
+}
